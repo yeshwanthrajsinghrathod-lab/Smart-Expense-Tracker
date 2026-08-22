@@ -1,5 +1,12 @@
 # 🚀 Smart Expense Tracker
 
+# 🚀 Smart Expense Tracker
+
+A robust, full-stack web application designed to help users manage their daily finances, track expenses, and monitor monthly budgets with automated alerts and visual analytics.
+
+🔗 **Live Demo:** [https://smart-expense-tracker-quwe.onrender.com](https://smart-expense-tracker-quwe.onrender.com)
+
+
 A feature-rich, secure, and multi-user web application built with **Flask**, **SQLite**, and **Machine Learning** to track, manage, and predict your daily and monthly expenses.
 
 ## ✨ Features
