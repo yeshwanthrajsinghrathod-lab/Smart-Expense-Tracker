@@ -1,0 +1,6 @@
+Flask
+gunicorn
+werkzeug
+reportlab
+scikit-learn
+numpy
